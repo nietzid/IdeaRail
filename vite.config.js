@@ -22,6 +22,7 @@ export default defineConfig({
   },
   base: '/idearail',
   server: {
+    host: true,
     fs: {
       allow: [
         // search up for workspace root
