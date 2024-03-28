@@ -10,6 +10,7 @@ export default defineConfig({
       filename: "remoteEntry.js",
       exposes: {
         "./App": "./src/App",
+        "./UseAuth": "./src/context/AuthProvider",
       },
       shared: ["react", "react-dom"],
     }),
